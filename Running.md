@@ -12,5 +12,5 @@ However, in order to run it, one has to disable gatekeeper.
 4. You can now run the Mac DiMe tracker as normal.
 5. As soon as the DiMe tracker is running, we recommend to switch back to the "Mac App Store and identified developers" setting.
 
-[[gatekeeper_instructions/system_preferences]]
-[[gatekeeper_instructions/security_settings]]
+[[gatekeeper_instructions/system_preferences.png]]
+[[gatekeeper_instructions/security_settings.png]]
