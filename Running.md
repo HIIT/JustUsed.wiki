@@ -10,7 +10,7 @@ However, in order to run it, one has to disable gatekeeper.
 2. Disable the lock in Security and Privacy (General) settings by using your own Mac's administrator password. 
 3. Click on Anywhere (OS X will ask you to confirm).
 4. You can now run the Mac DiMe tracker as normal.
-5. As soon as the DiMe tracker is running, we recommend to switch back to the "Mac App Store and identified developers" setting.
+5. As soon as the DiMe tracker is running, we recommend to switch back to the "Mac App Store and identified developers" setting. You won't have to repeat these steps until you reinstall (or upgrade) the application.
 
 [[gatekeeper_instructions/system_preferences.png]]
 [[gatekeeper_instructions/security_settings.png]]
