@@ -1,4 +1,1 @@
-Also see the readme
-
-### Important pages
-- [[Running]]: Instructions on how to run Mac Desktop Tracker (version 1.0.2)
+Please see the readme on the [main page](http://www.github.com/HIIT/JustUsed).
