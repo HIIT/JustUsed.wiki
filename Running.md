@@ -1,4 +1,4 @@
-As of version 1.0.2 the Mac Desktop Tracker (codename JustUsed) is not digitally signed, meaning that OS X will complain that the program comes from an unknown source.
+**NOTE: Performing these steps should no longer be necessary: as of 27 January 2016, the Mac Desktop Tracker should be digitally signed by Aalto University.**
 
 The Mac Desktop tracker can be installed like any other application (by dragging it to Applications folder on your Mac).
 
